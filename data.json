@@ -1,7 +1,7 @@
 {
  "meta": {
   "format": 2,
-  "imported": "2026-11-23",
+  "imported": "2026-11-30",
   "sources": [
    "WFCD/warframe-items (MIT)",
    "wiki.warframe.com data modules"
@@ -64149,7 +64149,7 @@
   },
   "Melee Fortification": {
    "type": "melee",
-   "rarity": "Common",
+   "rarity": "Uncommon",
    "maxRank": 5,
    "text": [
     "On Melee Kill: +210 Armor for 10s"
@@ -64165,7 +64165,7 @@
   },
   "Melee Retaliation": {
    "type": "melee",
-   "rarity": "Common",
+   "rarity": "Uncommon",
    "maxRank": 5,
    "text": [
     "Gain 30% Melee Damage for every 200 current Shields, up to 420%. Bonus halved for Overshields."
