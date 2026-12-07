@@ -1,7 +1,7 @@
 {
  "meta": {
   "format": 2,
-  "imported": "2026-11-30",
+  "imported": "2026-12-07",
   "sources": [
    "WFCD/warframe-items (MIT)",
    "wiki.warframe.com data modules"
@@ -74851,11 +74851,11 @@
        }
       },
       "fireRate": {
-       "Brash": 12,
-       "Palmaris": 12,
-       "Shrewd": 12,
-       "Steadyslam": 12,
-       "Tremor": 12
+       "Brash": 30,
+       "Palmaris": 28,
+       "Shrewd": 26,
+       "Steadyslam": 20,
+       "Tremor": 16
       },
       "magazine": {
        "GigaHighest": 113,
@@ -75093,11 +75093,11 @@
        }
       },
       "fireRate": {
-       "Brash": 12,
-       "Palmaris": 12,
-       "Shrewd": 12,
-       "Steadyslam": 12,
-       "Tremor": 12
+       "Brash": 30,
+       "Palmaris": 28,
+       "Shrewd": 26,
+       "Steadyslam": 20,
+       "Tremor": 16
       },
       "magazine": {
        "GigaHighest": 113,
@@ -75355,11 +75355,11 @@
        }
       },
       "fireRate": {
-       "Gibber": 12,
-       "Haymaker": 12,
-       "Lovetap": 12,
-       "Ramble": 12,
-       "Ulnaris": 12
+       "Gibber": 40,
+       "Haymaker": 21,
+       "Lovetap": 24,
+       "Ramble": 37,
+       "Ulnaris": 30
       },
       "magazine": {
        "GigaHighest": 113,
@@ -75602,11 +75602,11 @@
        }
       },
       "fireRate": {
-       "Gibber": 12,
+       "Gibber": 31,
        "Haymaker": 12,
-       "Lovetap": 12,
-       "Ramble": 12,
-       "Ulnaris": 12
+       "Lovetap": 15,
+       "Ramble": 28,
+       "Ulnaris": 21
       },
       "magazine": {
        "GigaHighest": 113,
